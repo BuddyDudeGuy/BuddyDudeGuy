@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/BuddyDudeGuy">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&height=60&lines=Talha+Hussain+Mahr;Data+Scientist+%7C+ML+Engineer;Spatial+Analyst+%7C+AI+Builder" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&height=60&lines=Talha+Hussain+Mahr;Data+Scientist+%7C+ML+Engineer;AI+%26+Automation+Builder" alt="Typing SVG" />
   </a>
 </p>
 
@@ -8,11 +8,11 @@
 
 ## About
 
-I'm a Computer Science student at the University of Calgary with a deep focus on data science, machine learning, and spatial analysis. I enjoy working across the full data pipeline — from messy raw data to clean insights, predictive models, and interactive visualizations that tell a story.
+I'm a Computer Science student at the University of Calgary with a deep focus on data science and machine learning. I enjoy working across the full data pipeline — from messy raw data to clean, standardized datasets, predictive models, and interactive visuals that have real-world impact and are easy for anyone to understand.
 
-My interests span statistical modeling, training small-parameter language models, and building AI-powered tools that solve real problems. I'm drawn to the intersection of geospatial data and machine learning, where location-aware models can uncover patterns that traditional approaches miss.
+I spend a lot of my time training small-parameter language models, building AI-powered tools and automations, and testing out different models to see what works best. I like tackling a wide range of problems — whether that's spatial analysis, case competitions, or anything where data can drive better decisions.
 
-When I'm not writing Python or SQL, I'm exploring new ways to make data more accessible — whether that's through dashboards, web apps, or open-source contributions.
+Outside of writing Python and SQL, I'm usually brushing up on frontend and UI/UX to level up how I deliver my work. Good data deserves a good presentation.
 
 ---
 
@@ -22,6 +22,17 @@ When I'm not writing Python or SQL, I'm exploring new ways to make data more acc
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+</p>
+
+### Also Work With
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge" />
 </p>
 
 ### Data & Analysis
@@ -73,6 +84,14 @@ When I'm not writing Python or SQL, I'm exploring new ways to make data more acc
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+### Frontend
+<p>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
 ### Cloud
