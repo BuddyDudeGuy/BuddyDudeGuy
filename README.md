@@ -100,14 +100,7 @@ Outside of writing Python and SQL, I'm usually brushing up on frontend and UI/UX
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
 </p>
 
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BuddyDudeGuy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BuddyDudeGuy&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</p>
+--
 
 ---
 
